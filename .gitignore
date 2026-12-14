@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+my_ppo_agent_breakout.zip
 # C extensions
 *.so
 
