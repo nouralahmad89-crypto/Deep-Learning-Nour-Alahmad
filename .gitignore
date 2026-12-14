@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 
 my_ppo_agent_breakout.zip
+hface.token
 # C extensions
 *.so
 
