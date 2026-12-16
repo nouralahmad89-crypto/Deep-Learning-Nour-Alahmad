@@ -223,3 +223,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lunar Lander-labben: modeller laddas upp på itslearning, inte till GitHub
+Labb-LunarLander/models/
+Labb-LunarLander/checkpoints/
+*.pth
