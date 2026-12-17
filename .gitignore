@@ -228,3 +228,5 @@ __marimo__/
 Labb-LunarLander/models/
 Labb-LunarLander/checkpoints/
 *.pth
+Labb-LunarLander/logs/
+Labb-LunarLander/PLAN.md
